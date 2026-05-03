@@ -1,0 +1,11 @@
+.DS_Store
+.build/
+.swiftpm/
+.clangd/
+
+# Xcode user data
+xcuserdata/
+*.xcuserstate
+
+# App build products
+DerivedData/
